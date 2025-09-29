@@ -1,0 +1,97 @@
+
+
+// This is PUT Command
+{
+    "args": {},
+    "data": "{\r\n    \r\n    \"name\":\"MAdiha\",\r\n    \"JOB\": \"Berozgar\"\r\n}",
+    "files": {},
+    "form": {},
+    "headers": {
+        "Accept": "*/*",
+        "Accept-Encoding": "gzip, deflate, br",
+        "Content-Length": "55",
+        "Content-Type": "application/json",
+        "Host": "httpbin.org",
+        "Postman-Token": "982a8f59-5fac-4221-81f0-bed750fe8973",
+        "User-Agent": "PostmanRuntime/7.45.0",
+        "X-Amzn-Trace-Id": "Root=1-68da068b-5d8a7d5120a339d57fc08f10"
+    },
+    "json": {
+        "JOB": "Berozgar",
+        "name": "MAdiha"
+    },
+    "origin": "203.153.32.222",
+    "url": "https://httpbin.org/put"
+},
+
+{
+    "args": {},
+    "data": "{\r\n    \"name\":\"Tipu\",\r\n    \"job\": \"berozgar\"\r\n}\r\n\r\n",
+    "files": {},
+    "form": {},
+    "headers": {
+        "Accept": "*/*",
+        "Accept-Encoding": "gzip, deflate, br",
+        "Content-Length": "51",
+        "Content-Type": "application/json",
+        "Host": "httpbin.org",
+        "Postman-Token": "a60cf0bc-4cb8-4cf3-92e0-a5dd714d80bb",
+        "User-Agent": "PostmanRuntime/7.45.0",
+        "X-Amzn-Trace-Id": "Root=1-68da0732-0aaef1846588666e62e08719"
+    },
+    "json": {
+        "job": "berozgar",
+        "name": "Tipu"
+    },
+    "origin": "203.153.32.222",
+    "url": "https://httpbin.org/put"
+},
+
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+// This is DELETE Command
+{
+    "args": {},
+    "data": "{\r\n    \"name\":\"Tipu\",\r\n    \"job\": \"berozgar\"\r\n}\r\n\r\n",
+    "files": {},
+    "form": {},
+    "headers": {
+        "Accept": "*/*",
+        "Accept-Encoding": "gzip, deflate, br",
+        "Content-Length": "51",
+        "Content-Type": "application/json",
+        "Host": "httpbin.org",
+        "Postman-Token": "ea3d5f5a-3270-4349-a4cb-0658f2435885",
+        "User-Agent": "PostmanRuntime/7.45.0",
+        "X-Amzn-Trace-Id": "Root=1-68da0855-0da2716022fc01aa7553811a"
+    },
+    "json": {
+        "job": "berozgar",
+        "name": "Tipu"
+    },
+    "origin": "203.153.32.222",
+    "url": "https://httpbin.org/delete"
+},
+
+{
+    "args": {},
+    "data": "{\r\n    \"name\":\"MADIHA\",\r\n    \"job\": \"berozgar\"\r\n}\r\n\r\n",
+    "files": {},
+    "form": {},
+    "headers": {
+        "Accept": "*/*",
+        "Accept-Encoding": "gzip, deflate, br",
+        "Content-Length": "53",
+        "Content-Type": "application/json",
+        "Host": "httpbin.org",
+        "Postman-Token": "e5600b9e-80d9-45d0-8b3f-9b4b0ccf6dfc",
+        "User-Agent": "PostmanRuntime/7.45.0",
+        "X-Amzn-Trace-Id": "Root=1-68da08a4-5fa6e7cc6a1ab87d7add29a3"
+    },
+    "json": {
+        "job": "berozgar",
+        "name": "MADIHA"
+    },
+    "origin": "203.153.32.222",
+    "url": "https://httpbin.org/delete"
+}
